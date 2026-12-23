@@ -111,3 +111,28 @@ The dashboard will open in your browser.
 ## Project Scope
 
 MovieIQ currently focuses on data analytics, visualization, and statistical testing. It does not include a trained machine learning prediction model.
+
+## 📸 Dashboard Preview
+
+### 1. Home
+![Home Dashboard](screenshots/home.png)
+
+### 2. Movie Explorer
+![Movie Explorer](screenshots/movie_explorer.png)
+
+### 3. Financial Analysis
+![Financial Analysis](screenshots/financial_analysis_1.png)
+
+![Financial Analysis](screenshots/financial_analysis_2.png)
+
+![Financial Analysis](screenshots/financial_analysis_3.png)
+
+### 4. Genre Analysis
+![Genre Analysis](screenshots/genre_analysis_1.png)
+
+![Genre Analysis](screenshots/genre_analysis_2.png)
+
+### 5. Statistical Insights
+![Statistical Insights](screenshots/statistical_insights_1.png)
+
+![Statistical Insights](screenshots/statistical_insights_2.png)
