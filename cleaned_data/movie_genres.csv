@@ -1,0 +1,1820 @@
+movie_id,genre_id,genre_name
+1,10749,Romance
+2,18,Drama
+3,35,Comedy
+4,18,Drama
+5,35,Comedy
+6,10749,Romance
+7,12,Adventure
+8,28,Action
+9,27,Horror
+10,27,Horror
+11,28,Action
+12,27,Horror
+13,27,Horror
+15,12,Adventure
+16,18,Drama
+17,16,Animation
+18,28,Action
+19,10749,Romance
+20,35,Comedy
+21,27,Horror
+23,53,Thriller
+24,27,Horror
+25,35,Comedy
+26,878,Science Fiction
+27,18,Drama
+28,12,Adventure
+29,16,Animation
+30,878,Science Fiction
+31,53,Thriller
+32,12,Adventure
+33,16,Animation
+34,878,Science Fiction
+36,16,Animation
+37,878,Science Fiction
+38,16,Animation
+39,16,Animation
+40,878,Science Fiction
+41,10749,Romance
+42,16,Animation
+43,28,Action
+44,28,Action
+45,27,Horror
+46,12,Adventure
+47,10749,Romance
+48,18,Drama
+49,10749,Romance
+50,16,Animation
+51,27,Horror
+52,10749,Romance
+53,12,Adventure
+54,27,Horror
+56,53,Thriller
+57,28,Action
+58,27,Horror
+59,35,Comedy
+60,53,Thriller
+61,28,Action
+62,53,Thriller
+63,12,Adventure
+64,18,Drama
+67,35,Comedy
+69,16,Animation
+70,16,Animation
+71,18,Drama
+72,10749,Romance
+73,16,Animation
+74,16,Animation
+75,27,Horror
+76,10749,Romance
+77,878,Science Fiction
+78,53,Thriller
+79,878,Science Fiction
+80,10749,Romance
+81,10749,Romance
+82,18,Drama
+83,18,Drama
+84,878,Science Fiction
+85,18,Drama
+86,16,Animation
+87,10749,Romance
+88,10749,Romance
+89,27,Horror
+90,18,Drama
+91,16,Animation
+92,16,Animation
+93,35,Comedy
+94,12,Adventure
+95,10749,Romance
+96,35,Comedy
+97,35,Comedy
+99,878,Science Fiction
+100,16,Animation
+101,10749,Romance
+102,28,Action
+103,53,Thriller
+104,10749,Romance
+105,878,Science Fiction
+106,35,Comedy
+107,12,Adventure
+108,27,Horror
+109,878,Science Fiction
+111,27,Horror
+112,35,Comedy
+113,10749,Romance
+114,10749,Romance
+115,16,Animation
+116,878,Science Fiction
+117,16,Animation
+118,878,Science Fiction
+119,10749,Romance
+120,878,Science Fiction
+121,10749,Romance
+123,18,Drama
+124,28,Action
+125,18,Drama
+127,12,Adventure
+128,18,Drama
+129,10749,Romance
+130,27,Horror
+131,28,Action
+132,35,Comedy
+133,16,Animation
+134,878,Science Fiction
+135,28,Action
+136,35,Comedy
+137,35,Comedy
+138,28,Action
+139,18,Drama
+141,53,Thriller
+142,35,Comedy
+143,12,Adventure
+144,12,Adventure
+145,16,Animation
+146,27,Horror
+147,10749,Romance
+148,35,Comedy
+149,53,Thriller
+151,27,Horror
+152,12,Adventure
+153,12,Adventure
+154,28,Action
+155,35,Comedy
+156,53,Thriller
+157,878,Science Fiction
+158,16,Animation
+159,16,Animation
+160,18,Drama
+161,12,Adventure
+162,18,Drama
+163,10749,Romance
+164,878,Science Fiction
+165,878,Science Fiction
+166,16,Animation
+167,53,Thriller
+169,35,Comedy
+170,27,Horror
+171,12,Adventure
+172,16,Animation
+173,18,Drama
+174,53,Thriller
+175,18,Drama
+176,53,Thriller
+178,12,Adventure
+180,53,Thriller
+181,53,Thriller
+182,16,Animation
+183,10749,Romance
+184,18,Drama
+185,27,Horror
+186,53,Thriller
+187,12,Adventure
+188,53,Thriller
+189,28,Action
+190,16,Animation
+191,878,Science Fiction
+192,28,Action
+193,28,Action
+194,27,Horror
+195,10749,Romance
+197,878,Science Fiction
+198,28,Action
+199,878,Science Fiction
+200,27,Horror
+201,878,Science Fiction
+202,878,Science Fiction
+203,16,Animation
+205,878,Science Fiction
+206,878,Science Fiction
+208,878,Science Fiction
+209,16,Animation
+210,18,Drama
+211,53,Thriller
+212,16,Animation
+213,12,Adventure
+214,16,Animation
+215,35,Comedy
+216,35,Comedy
+217,18,Drama
+218,35,Comedy
+219,53,Thriller
+220,53,Thriller
+221,12,Adventure
+222,53,Thriller
+223,18,Drama
+224,53,Thriller
+225,10749,Romance
+226,53,Thriller
+227,16,Animation
+228,53,Thriller
+229,53,Thriller
+230,878,Science Fiction
+231,28,Action
+232,27,Horror
+233,10749,Romance
+234,28,Action
+235,53,Thriller
+236,12,Adventure
+237,10749,Romance
+238,53,Thriller
+239,12,Adventure
+240,10749,Romance
+241,10749,Romance
+242,53,Thriller
+243,35,Comedy
+244,27,Horror
+245,27,Horror
+246,18,Drama
+247,53,Thriller
+248,18,Drama
+249,53,Thriller
+250,12,Adventure
+251,12,Adventure
+252,18,Drama
+253,878,Science Fiction
+254,878,Science Fiction
+255,10749,Romance
+256,18,Drama
+257,53,Thriller
+258,35,Comedy
+259,18,Drama
+260,10749,Romance
+261,878,Science Fiction
+262,878,Science Fiction
+264,53,Thriller
+266,27,Horror
+267,35,Comedy
+268,53,Thriller
+270,10749,Romance
+271,878,Science Fiction
+272,16,Animation
+273,27,Horror
+274,53,Thriller
+275,53,Thriller
+276,878,Science Fiction
+277,28,Action
+278,27,Horror
+280,12,Adventure
+283,10749,Romance
+285,28,Action
+287,16,Animation
+289,53,Thriller
+290,12,Adventure
+291,53,Thriller
+293,12,Adventure
+294,53,Thriller
+295,35,Comedy
+296,16,Animation
+297,28,Action
+299,18,Drama
+300,53,Thriller
+302,16,Animation
+303,18,Drama
+304,16,Animation
+305,10749,Romance
+306,12,Adventure
+307,16,Animation
+309,878,Science Fiction
+310,28,Action
+311,27,Horror
+312,12,Adventure
+313,28,Action
+314,53,Thriller
+315,53,Thriller
+316,27,Horror
+317,35,Comedy
+318,35,Comedy
+319,27,Horror
+320,53,Thriller
+321,53,Thriller
+322,12,Adventure
+323,16,Animation
+324,53,Thriller
+325,35,Comedy
+326,10749,Romance
+328,10749,Romance
+329,12,Adventure
+331,35,Comedy
+332,27,Horror
+333,16,Animation
+334,53,Thriller
+335,28,Action
+336,27,Horror
+337,35,Comedy
+338,10749,Romance
+339,16,Animation
+340,12,Adventure
+341,878,Science Fiction
+342,878,Science Fiction
+343,10749,Romance
+344,27,Horror
+345,18,Drama
+346,16,Animation
+347,878,Science Fiction
+348,16,Animation
+349,53,Thriller
+350,12,Adventure
+351,878,Science Fiction
+352,27,Horror
+353,878,Science Fiction
+354,53,Thriller
+356,35,Comedy
+357,18,Drama
+358,18,Drama
+359,878,Science Fiction
+360,18,Drama
+361,27,Horror
+362,10749,Romance
+363,18,Drama
+364,28,Action
+365,12,Adventure
+366,35,Comedy
+367,53,Thriller
+368,878,Science Fiction
+369,28,Action
+370,27,Horror
+371,10749,Romance
+372,18,Drama
+373,28,Action
+374,878,Science Fiction
+375,28,Action
+376,12,Adventure
+377,10749,Romance
+378,16,Animation
+379,53,Thriller
+380,53,Thriller
+381,27,Horror
+382,12,Adventure
+383,28,Action
+384,27,Horror
+385,27,Horror
+386,878,Science Fiction
+387,10749,Romance
+389,28,Action
+390,53,Thriller
+391,12,Adventure
+392,12,Adventure
+393,16,Animation
+394,16,Animation
+395,35,Comedy
+396,27,Horror
+397,16,Animation
+398,878,Science Fiction
+399,53,Thriller
+400,18,Drama
+401,10749,Romance
+402,53,Thriller
+403,27,Horror
+404,16,Animation
+405,10749,Romance
+406,18,Drama
+407,28,Action
+408,53,Thriller
+409,16,Animation
+410,18,Drama
+411,12,Adventure
+412,10749,Romance
+413,53,Thriller
+414,16,Animation
+415,28,Action
+416,53,Thriller
+417,10749,Romance
+418,27,Horror
+419,10749,Romance
+420,12,Adventure
+421,28,Action
+423,35,Comedy
+424,18,Drama
+425,27,Horror
+427,878,Science Fiction
+428,10749,Romance
+429,28,Action
+430,28,Action
+431,878,Science Fiction
+432,35,Comedy
+433,878,Science Fiction
+434,27,Horror
+435,35,Comedy
+436,53,Thriller
+437,28,Action
+438,12,Adventure
+439,28,Action
+440,878,Science Fiction
+441,16,Animation
+442,18,Drama
+443,35,Comedy
+444,878,Science Fiction
+445,878,Science Fiction
+446,18,Drama
+447,27,Horror
+448,18,Drama
+450,28,Action
+451,10749,Romance
+453,12,Adventure
+454,878,Science Fiction
+455,878,Science Fiction
+456,27,Horror
+457,53,Thriller
+458,878,Science Fiction
+459,16,Animation
+460,12,Adventure
+462,10749,Romance
+463,35,Comedy
+464,12,Adventure
+465,10749,Romance
+466,878,Science Fiction
+467,53,Thriller
+468,12,Adventure
+469,10749,Romance
+470,28,Action
+471,53,Thriller
+472,27,Horror
+473,28,Action
+474,35,Comedy
+476,878,Science Fiction
+477,28,Action
+478,35,Comedy
+479,53,Thriller
+480,53,Thriller
+481,12,Adventure
+482,16,Animation
+483,35,Comedy
+484,12,Adventure
+485,878,Science Fiction
+487,53,Thriller
+488,16,Animation
+489,28,Action
+490,878,Science Fiction
+491,18,Drama
+492,35,Comedy
+494,878,Science Fiction
+495,35,Comedy
+496,12,Adventure
+497,28,Action
+498,27,Horror
+499,10749,Romance
+500,10749,Romance
+501,27,Horror
+502,53,Thriller
+503,878,Science Fiction
+504,27,Horror
+505,878,Science Fiction
+506,27,Horror
+507,27,Horror
+508,12,Adventure
+509,12,Adventure
+510,28,Action
+512,53,Thriller
+513,27,Horror
+514,35,Comedy
+515,12,Adventure
+516,16,Animation
+517,18,Drama
+519,35,Comedy
+520,53,Thriller
+521,18,Drama
+522,18,Drama
+523,27,Horror
+524,878,Science Fiction
+525,878,Science Fiction
+526,53,Thriller
+529,18,Drama
+530,27,Horror
+532,16,Animation
+533,35,Comedy
+534,10749,Romance
+535,878,Science Fiction
+537,28,Action
+538,28,Action
+539,878,Science Fiction
+540,28,Action
+541,12,Adventure
+542,12,Adventure
+543,28,Action
+544,12,Adventure
+545,12,Adventure
+546,878,Science Fiction
+547,12,Adventure
+548,16,Animation
+549,878,Science Fiction
+550,28,Action
+551,10749,Romance
+552,53,Thriller
+553,28,Action
+554,27,Horror
+555,28,Action
+556,53,Thriller
+557,28,Action
+558,10749,Romance
+559,16,Animation
+560,10749,Romance
+561,35,Comedy
+562,27,Horror
+563,18,Drama
+564,35,Comedy
+565,16,Animation
+567,27,Horror
+568,28,Action
+569,28,Action
+570,27,Horror
+571,878,Science Fiction
+572,10749,Romance
+573,878,Science Fiction
+574,18,Drama
+575,35,Comedy
+576,53,Thriller
+577,27,Horror
+578,16,Animation
+579,18,Drama
+580,12,Adventure
+581,35,Comedy
+583,53,Thriller
+584,10749,Romance
+585,35,Comedy
+586,16,Animation
+587,16,Animation
+588,12,Adventure
+589,16,Animation
+590,35,Comedy
+591,16,Animation
+592,35,Comedy
+594,18,Drama
+595,12,Adventure
+596,35,Comedy
+597,27,Horror
+598,10749,Romance
+599,12,Adventure
+600,18,Drama
+602,18,Drama
+604,12,Adventure
+605,27,Horror
+607,28,Action
+608,35,Comedy
+609,53,Thriller
+610,53,Thriller
+611,35,Comedy
+612,18,Drama
+613,12,Adventure
+615,18,Drama
+616,53,Thriller
+617,12,Adventure
+618,28,Action
+619,12,Adventure
+620,27,Horror
+621,28,Action
+622,10749,Romance
+623,10749,Romance
+624,12,Adventure
+625,35,Comedy
+626,27,Horror
+627,28,Action
+629,16,Animation
+630,28,Action
+631,28,Action
+632,27,Horror
+633,878,Science Fiction
+634,27,Horror
+635,878,Science Fiction
+636,16,Animation
+637,16,Animation
+638,35,Comedy
+639,27,Horror
+640,28,Action
+641,878,Science Fiction
+642,10749,Romance
+643,27,Horror
+645,28,Action
+646,18,Drama
+647,28,Action
+648,28,Action
+649,53,Thriller
+650,53,Thriller
+651,10749,Romance
+652,10749,Romance
+653,53,Thriller
+654,53,Thriller
+655,53,Thriller
+656,12,Adventure
+657,10749,Romance
+658,10749,Romance
+659,878,Science Fiction
+661,878,Science Fiction
+662,10749,Romance
+663,12,Adventure
+664,10749,Romance
+665,16,Animation
+666,10749,Romance
+667,878,Science Fiction
+668,18,Drama
+669,18,Drama
+670,28,Action
+671,10749,Romance
+672,27,Horror
+673,27,Horror
+674,12,Adventure
+676,27,Horror
+677,28,Action
+678,53,Thriller
+679,16,Animation
+680,878,Science Fiction
+681,878,Science Fiction
+682,878,Science Fiction
+683,878,Science Fiction
+684,878,Science Fiction
+685,18,Drama
+686,878,Science Fiction
+687,18,Drama
+688,16,Animation
+689,12,Adventure
+690,28,Action
+691,27,Horror
+692,878,Science Fiction
+693,53,Thriller
+694,35,Comedy
+695,878,Science Fiction
+696,16,Animation
+697,18,Drama
+698,18,Drama
+699,35,Comedy
+700,12,Adventure
+701,53,Thriller
+702,12,Adventure
+703,18,Drama
+704,28,Action
+705,35,Comedy
+706,35,Comedy
+707,35,Comedy
+708,16,Animation
+709,35,Comedy
+710,27,Horror
+711,53,Thriller
+712,18,Drama
+713,12,Adventure
+714,12,Adventure
+715,12,Adventure
+716,878,Science Fiction
+717,28,Action
+718,18,Drama
+720,10749,Romance
+721,12,Adventure
+722,878,Science Fiction
+723,18,Drama
+724,10749,Romance
+725,12,Adventure
+726,10749,Romance
+727,27,Horror
+728,27,Horror
+730,16,Animation
+731,18,Drama
+732,28,Action
+733,27,Horror
+734,18,Drama
+735,27,Horror
+736,53,Thriller
+737,35,Comedy
+738,10749,Romance
+740,10749,Romance
+741,27,Horror
+742,16,Animation
+743,27,Horror
+744,12,Adventure
+745,28,Action
+746,27,Horror
+747,35,Comedy
+748,18,Drama
+749,53,Thriller
+750,12,Adventure
+751,35,Comedy
+752,12,Adventure
+753,12,Adventure
+754,16,Animation
+755,35,Comedy
+756,27,Horror
+757,35,Comedy
+759,12,Adventure
+761,28,Action
+762,878,Science Fiction
+763,35,Comedy
+764,35,Comedy
+765,27,Horror
+766,10749,Romance
+767,16,Animation
+768,35,Comedy
+770,878,Science Fiction
+772,28,Action
+773,35,Comedy
+774,28,Action
+775,28,Action
+776,16,Animation
+777,878,Science Fiction
+778,35,Comedy
+779,12,Adventure
+780,12,Adventure
+781,878,Science Fiction
+782,35,Comedy
+783,10749,Romance
+784,16,Animation
+785,16,Animation
+786,27,Horror
+787,18,Drama
+788,28,Action
+789,12,Adventure
+790,28,Action
+791,10749,Romance
+792,27,Horror
+794,16,Animation
+795,18,Drama
+796,53,Thriller
+797,27,Horror
+798,53,Thriller
+799,53,Thriller
+800,18,Drama
+801,35,Comedy
+802,12,Adventure
+803,12,Adventure
+806,27,Horror
+807,10749,Romance
+808,16,Animation
+809,18,Drama
+810,12,Adventure
+811,16,Animation
+812,28,Action
+814,18,Drama
+815,18,Drama
+816,10749,Romance
+817,35,Comedy
+818,12,Adventure
+819,878,Science Fiction
+820,16,Animation
+821,10749,Romance
+822,53,Thriller
+823,16,Animation
+824,28,Action
+825,878,Science Fiction
+826,28,Action
+827,10749,Romance
+829,16,Animation
+830,35,Comedy
+832,35,Comedy
+833,16,Animation
+834,12,Adventure
+835,18,Drama
+836,10749,Romance
+837,53,Thriller
+838,12,Adventure
+839,28,Action
+840,28,Action
+841,35,Comedy
+842,10749,Romance
+843,10749,Romance
+844,53,Thriller
+845,35,Comedy
+846,12,Adventure
+847,878,Science Fiction
+848,27,Horror
+850,53,Thriller
+851,12,Adventure
+852,27,Horror
+853,12,Adventure
+854,35,Comedy
+855,27,Horror
+856,53,Thriller
+858,10749,Romance
+859,28,Action
+860,16,Animation
+861,878,Science Fiction
+863,18,Drama
+864,16,Animation
+865,12,Adventure
+866,16,Animation
+867,12,Adventure
+868,10749,Romance
+869,10749,Romance
+870,16,Animation
+871,53,Thriller
+872,878,Science Fiction
+873,18,Drama
+874,18,Drama
+875,10749,Romance
+876,878,Science Fiction
+878,27,Horror
+879,10749,Romance
+880,18,Drama
+881,28,Action
+882,27,Horror
+883,28,Action
+884,28,Action
+885,10749,Romance
+886,16,Animation
+887,10749,Romance
+888,53,Thriller
+889,10749,Romance
+890,10749,Romance
+891,28,Action
+892,35,Comedy
+893,878,Science Fiction
+894,18,Drama
+895,28,Action
+897,28,Action
+898,18,Drama
+899,18,Drama
+900,12,Adventure
+901,18,Drama
+902,53,Thriller
+903,12,Adventure
+904,10749,Romance
+905,53,Thriller
+906,16,Animation
+907,878,Science Fiction
+909,12,Adventure
+910,12,Adventure
+911,28,Action
+912,16,Animation
+913,27,Horror
+914,12,Adventure
+915,28,Action
+916,27,Horror
+917,16,Animation
+918,35,Comedy
+919,12,Adventure
+920,35,Comedy
+921,53,Thriller
+922,16,Animation
+923,53,Thriller
+924,878,Science Fiction
+925,27,Horror
+928,12,Adventure
+929,35,Comedy
+930,12,Adventure
+931,28,Action
+932,35,Comedy
+933,878,Science Fiction
+934,28,Action
+935,16,Animation
+936,12,Adventure
+937,10749,Romance
+938,35,Comedy
+939,16,Animation
+941,53,Thriller
+942,28,Action
+943,878,Science Fiction
+944,27,Horror
+945,18,Drama
+946,18,Drama
+947,878,Science Fiction
+949,10749,Romance
+951,18,Drama
+952,28,Action
+953,53,Thriller
+954,18,Drama
+955,35,Comedy
+956,16,Animation
+957,10749,Romance
+958,35,Comedy
+960,35,Comedy
+961,10749,Romance
+962,35,Comedy
+963,16,Animation
+964,12,Adventure
+965,878,Science Fiction
+966,53,Thriller
+967,10749,Romance
+968,35,Comedy
+969,27,Horror
+970,28,Action
+971,27,Horror
+972,35,Comedy
+973,28,Action
+974,12,Adventure
+975,10749,Romance
+976,10749,Romance
+977,16,Animation
+978,53,Thriller
+979,18,Drama
+980,878,Science Fiction
+981,12,Adventure
+982,28,Action
+983,12,Adventure
+984,16,Animation
+985,10749,Romance
+986,53,Thriller
+987,28,Action
+988,12,Adventure
+989,10749,Romance
+990,10749,Romance
+991,27,Horror
+992,18,Drama
+993,12,Adventure
+994,878,Science Fiction
+995,12,Adventure
+996,18,Drama
+997,878,Science Fiction
+998,18,Drama
+999,28,Action
+1000,16,Animation
+1001,53,Thriller
+1002,18,Drama
+1003,27,Horror
+1004,878,Science Fiction
+1005,10749,Romance
+1007,27,Horror
+1008,878,Science Fiction
+1009,16,Animation
+1010,18,Drama
+1011,10749,Romance
+1012,16,Animation
+1013,16,Animation
+1014,12,Adventure
+1015,18,Drama
+1016,35,Comedy
+1017,16,Animation
+1018,878,Science Fiction
+1019,878,Science Fiction
+1020,35,Comedy
+1022,12,Adventure
+1023,18,Drama
+1024,16,Animation
+1025,10749,Romance
+1026,16,Animation
+1027,878,Science Fiction
+1028,28,Action
+1029,28,Action
+1030,27,Horror
+1031,53,Thriller
+1032,10749,Romance
+1033,27,Horror
+1034,18,Drama
+1035,16,Animation
+1036,35,Comedy
+1037,53,Thriller
+1038,28,Action
+1039,27,Horror
+1040,878,Science Fiction
+1042,878,Science Fiction
+1043,10749,Romance
+1044,53,Thriller
+1045,16,Animation
+1046,27,Horror
+1047,16,Animation
+1048,12,Adventure
+1049,10749,Romance
+1050,10749,Romance
+1051,27,Horror
+1052,12,Adventure
+1053,18,Drama
+1054,12,Adventure
+1055,18,Drama
+1056,10749,Romance
+1058,18,Drama
+1059,28,Action
+1060,12,Adventure
+1061,35,Comedy
+1062,35,Comedy
+1063,27,Horror
+1065,18,Drama
+1066,27,Horror
+1067,28,Action
+1068,28,Action
+1070,35,Comedy
+1071,16,Animation
+1072,16,Animation
+1073,878,Science Fiction
+1074,28,Action
+1075,18,Drama
+1076,18,Drama
+1077,16,Animation
+1078,35,Comedy
+1079,27,Horror
+1080,16,Animation
+1081,27,Horror
+1082,12,Adventure
+1083,16,Animation
+1084,53,Thriller
+1086,35,Comedy
+1087,35,Comedy
+1088,12,Adventure
+1089,16,Animation
+1090,10749,Romance
+1091,18,Drama
+1092,27,Horror
+1093,28,Action
+1094,18,Drama
+1095,53,Thriller
+1096,878,Science Fiction
+1097,35,Comedy
+1098,878,Science Fiction
+1099,878,Science Fiction
+1100,878,Science Fiction
+1102,27,Horror
+1103,35,Comedy
+1105,12,Adventure
+1106,10749,Romance
+1107,16,Animation
+1108,53,Thriller
+1109,10749,Romance
+1110,10749,Romance
+1111,878,Science Fiction
+1112,27,Horror
+1113,10749,Romance
+1114,53,Thriller
+1115,878,Science Fiction
+1116,12,Adventure
+1117,27,Horror
+1118,28,Action
+1119,35,Comedy
+1120,878,Science Fiction
+1121,10749,Romance
+1122,18,Drama
+1123,18,Drama
+1125,28,Action
+1127,28,Action
+1129,53,Thriller
+1130,878,Science Fiction
+1131,10749,Romance
+1132,12,Adventure
+1133,878,Science Fiction
+1134,35,Comedy
+1135,53,Thriller
+1136,28,Action
+1137,28,Action
+1138,12,Adventure
+1139,35,Comedy
+1140,35,Comedy
+1142,10749,Romance
+1143,53,Thriller
+1144,10749,Romance
+1145,35,Comedy
+1146,28,Action
+1147,53,Thriller
+1148,28,Action
+1149,53,Thriller
+1152,18,Drama
+1153,18,Drama
+1154,35,Comedy
+1155,18,Drama
+1156,878,Science Fiction
+1157,12,Adventure
+1160,28,Action
+1161,35,Comedy
+1162,12,Adventure
+1163,53,Thriller
+1164,28,Action
+1165,27,Horror
+1166,18,Drama
+1167,28,Action
+1168,28,Action
+1169,878,Science Fiction
+1170,12,Adventure
+1172,28,Action
+1173,35,Comedy
+1174,18,Drama
+1175,12,Adventure
+1176,28,Action
+1177,18,Drama
+1178,878,Science Fiction
+1179,10749,Romance
+1180,18,Drama
+1181,27,Horror
+1182,10749,Romance
+1183,27,Horror
+1184,53,Thriller
+1185,35,Comedy
+1186,35,Comedy
+1187,878,Science Fiction
+1188,28,Action
+1189,10749,Romance
+1190,878,Science Fiction
+1191,27,Horror
+1192,27,Horror
+1193,10749,Romance
+1194,27,Horror
+1196,12,Adventure
+1197,28,Action
+1198,35,Comedy
+1199,18,Drama
+1200,18,Drama
+1201,53,Thriller
+1202,53,Thriller
+1203,12,Adventure
+1204,18,Drama
+1205,53,Thriller
+1206,16,Animation
+1207,16,Animation
+1208,35,Comedy
+1209,10749,Romance
+1211,12,Adventure
+1212,18,Drama
+1213,53,Thriller
+1214,18,Drama
+1215,28,Action
+1216,10749,Romance
+1217,35,Comedy
+1219,16,Animation
+1221,27,Horror
+1222,53,Thriller
+1223,12,Adventure
+1224,28,Action
+1225,28,Action
+1226,12,Adventure
+1228,12,Adventure
+1229,10749,Romance
+1230,16,Animation
+1231,27,Horror
+1232,53,Thriller
+1233,35,Comedy
+1234,10749,Romance
+1235,35,Comedy
+1236,28,Action
+1237,35,Comedy
+1238,18,Drama
+1239,35,Comedy
+1240,878,Science Fiction
+1241,18,Drama
+1242,10749,Romance
+1243,16,Animation
+1244,10749,Romance
+1245,18,Drama
+1246,16,Animation
+1247,18,Drama
+1248,10749,Romance
+1249,35,Comedy
+1250,878,Science Fiction
+1251,10749,Romance
+1252,27,Horror
+1253,53,Thriller
+1254,28,Action
+1255,28,Action
+1256,12,Adventure
+1258,53,Thriller
+1259,12,Adventure
+1260,12,Adventure
+1261,35,Comedy
+1262,35,Comedy
+1263,35,Comedy
+1265,10749,Romance
+1266,16,Animation
+1267,16,Animation
+1268,35,Comedy
+1269,12,Adventure
+1270,878,Science Fiction
+1271,53,Thriller
+1272,12,Adventure
+1273,28,Action
+1274,18,Drama
+1275,28,Action
+1276,53,Thriller
+1277,12,Adventure
+1278,878,Science Fiction
+1279,27,Horror
+1280,18,Drama
+1281,28,Action
+1282,27,Horror
+1283,16,Animation
+1284,878,Science Fiction
+1285,16,Animation
+1286,28,Action
+1289,53,Thriller
+1290,35,Comedy
+1291,18,Drama
+1292,27,Horror
+1293,28,Action
+1294,10749,Romance
+1295,27,Horror
+1297,53,Thriller
+1298,27,Horror
+1299,27,Horror
+1300,35,Comedy
+1301,28,Action
+1302,35,Comedy
+1303,12,Adventure
+1304,18,Drama
+1306,18,Drama
+1307,16,Animation
+1308,16,Animation
+1309,16,Animation
+1310,10749,Romance
+1311,53,Thriller
+1312,18,Drama
+1313,28,Action
+1315,28,Action
+1316,12,Adventure
+1317,16,Animation
+1318,12,Adventure
+1319,10749,Romance
+1320,16,Animation
+1321,878,Science Fiction
+1323,35,Comedy
+1324,16,Animation
+1325,35,Comedy
+1326,27,Horror
+1327,28,Action
+1328,16,Animation
+1329,878,Science Fiction
+1330,53,Thriller
+1331,28,Action
+1332,27,Horror
+1333,35,Comedy
+1334,12,Adventure
+1335,12,Adventure
+1336,16,Animation
+1337,27,Horror
+1338,27,Horror
+1339,878,Science Fiction
+1340,18,Drama
+1341,27,Horror
+1342,10749,Romance
+1343,53,Thriller
+1344,27,Horror
+1345,53,Thriller
+1347,878,Science Fiction
+1348,35,Comedy
+1349,27,Horror
+1350,53,Thriller
+1351,10749,Romance
+1352,53,Thriller
+1353,878,Science Fiction
+1354,53,Thriller
+1355,27,Horror
+1357,16,Animation
+1358,878,Science Fiction
+1359,878,Science Fiction
+1360,27,Horror
+1361,53,Thriller
+1362,53,Thriller
+1363,18,Drama
+1364,878,Science Fiction
+1365,16,Animation
+1366,878,Science Fiction
+1367,35,Comedy
+1369,53,Thriller
+1370,27,Horror
+1372,878,Science Fiction
+1373,10749,Romance
+1374,27,Horror
+1375,53,Thriller
+1376,28,Action
+1377,27,Horror
+1378,27,Horror
+1379,35,Comedy
+1380,27,Horror
+1381,12,Adventure
+1382,10749,Romance
+1384,35,Comedy
+1385,28,Action
+1386,18,Drama
+1387,10749,Romance
+1388,27,Horror
+1389,10749,Romance
+1390,28,Action
+1391,18,Drama
+1392,12,Adventure
+1393,12,Adventure
+1394,18,Drama
+1395,10749,Romance
+1396,16,Animation
+1397,18,Drama
+1398,10749,Romance
+1399,878,Science Fiction
+1400,878,Science Fiction
+1401,10749,Romance
+1403,12,Adventure
+1405,16,Animation
+1407,16,Animation
+1408,28,Action
+1409,35,Comedy
+1410,878,Science Fiction
+1411,27,Horror
+1412,53,Thriller
+1413,12,Adventure
+1415,35,Comedy
+1416,53,Thriller
+1417,53,Thriller
+1418,12,Adventure
+1419,12,Adventure
+1420,18,Drama
+1421,12,Adventure
+1422,53,Thriller
+1424,35,Comedy
+1425,10749,Romance
+1426,12,Adventure
+1428,27,Horror
+1429,53,Thriller
+1430,16,Animation
+1431,35,Comedy
+1432,35,Comedy
+1433,12,Adventure
+1435,28,Action
+1436,18,Drama
+1437,35,Comedy
+1438,35,Comedy
+1440,35,Comedy
+1442,28,Action
+1443,27,Horror
+1444,16,Animation
+1445,10749,Romance
+1446,12,Adventure
+1447,18,Drama
+1448,10749,Romance
+1449,12,Adventure
+1450,10749,Romance
+1451,27,Horror
+1452,18,Drama
+1453,53,Thriller
+1456,27,Horror
+1457,878,Science Fiction
+1458,35,Comedy
+1459,18,Drama
+1460,878,Science Fiction
+1461,10749,Romance
+1462,878,Science Fiction
+1464,16,Animation
+1465,18,Drama
+1466,10749,Romance
+1467,16,Animation
+1468,18,Drama
+1470,10749,Romance
+1471,53,Thriller
+1472,18,Drama
+1473,16,Animation
+1474,878,Science Fiction
+1475,878,Science Fiction
+1476,12,Adventure
+1477,12,Adventure
+1478,16,Animation
+1480,12,Adventure
+1481,28,Action
+1482,53,Thriller
+1483,28,Action
+1484,28,Action
+1485,28,Action
+1486,35,Comedy
+1487,10749,Romance
+1488,878,Science Fiction
+1489,27,Horror
+1490,10749,Romance
+1491,18,Drama
+1492,12,Adventure
+1493,10749,Romance
+1494,18,Drama
+1495,16,Animation
+1496,878,Science Fiction
+1497,27,Horror
+1499,28,Action
+1500,12,Adventure
+1501,10749,Romance
+1502,12,Adventure
+1503,12,Adventure
+1504,16,Animation
+1505,27,Horror
+1506,878,Science Fiction
+1507,16,Animation
+1509,878,Science Fiction
+1510,878,Science Fiction
+1511,12,Adventure
+1512,53,Thriller
+1513,12,Adventure
+1514,16,Animation
+1515,878,Science Fiction
+1516,27,Horror
+1517,10749,Romance
+1518,10749,Romance
+1520,27,Horror
+1521,35,Comedy
+1522,16,Animation
+1524,53,Thriller
+1525,53,Thriller
+1527,28,Action
+1528,16,Animation
+1529,53,Thriller
+1530,16,Animation
+1531,35,Comedy
+1532,35,Comedy
+1533,53,Thriller
+1534,27,Horror
+1535,16,Animation
+1536,878,Science Fiction
+1537,16,Animation
+1538,27,Horror
+1539,878,Science Fiction
+1540,10749,Romance
+1541,16,Animation
+1542,18,Drama
+1544,53,Thriller
+1545,27,Horror
+1547,18,Drama
+1548,16,Animation
+1549,18,Drama
+1551,28,Action
+1552,10749,Romance
+1553,27,Horror
+1554,18,Drama
+1555,10749,Romance
+1556,12,Adventure
+1557,27,Horror
+1558,18,Drama
+1559,27,Horror
+1560,878,Science Fiction
+1561,28,Action
+1562,12,Adventure
+1563,12,Adventure
+1564,27,Horror
+1565,18,Drama
+1566,27,Horror
+1567,35,Comedy
+1568,10749,Romance
+1569,16,Animation
+1570,12,Adventure
+1571,18,Drama
+1573,12,Adventure
+1574,12,Adventure
+1575,878,Science Fiction
+1576,12,Adventure
+1577,10749,Romance
+1578,878,Science Fiction
+1579,16,Animation
+1580,28,Action
+1581,35,Comedy
+1582,10749,Romance
+1583,18,Drama
+1584,16,Animation
+1585,878,Science Fiction
+1586,28,Action
+1587,18,Drama
+1588,16,Animation
+1589,27,Horror
+1590,878,Science Fiction
+1591,35,Comedy
+1592,10749,Romance
+1593,35,Comedy
+1594,28,Action
+1595,16,Animation
+1597,53,Thriller
+1598,27,Horror
+1599,35,Comedy
+1600,10749,Romance
+1601,18,Drama
+1602,12,Adventure
+1603,53,Thriller
+1605,28,Action
+1606,12,Adventure
+1607,35,Comedy
+1608,28,Action
+1609,27,Horror
+1610,10749,Romance
+1611,10749,Romance
+1612,18,Drama
+1613,53,Thriller
+1614,16,Animation
+1615,878,Science Fiction
+1616,12,Adventure
+1617,10749,Romance
+1618,28,Action
+1619,53,Thriller
+1620,12,Adventure
+1621,16,Animation
+1622,27,Horror
+1623,35,Comedy
+1624,16,Animation
+1625,18,Drama
+1626,878,Science Fiction
+1627,878,Science Fiction
+1628,27,Horror
+1629,35,Comedy
+1630,53,Thriller
+1631,53,Thriller
+1632,12,Adventure
+1633,35,Comedy
+1634,16,Animation
+1636,10749,Romance
+1637,35,Comedy
+1638,28,Action
+1639,28,Action
+1640,53,Thriller
+1642,10749,Romance
+1643,53,Thriller
+1644,10749,Romance
+1645,10749,Romance
+1646,27,Horror
+1647,12,Adventure
+1648,35,Comedy
+1649,53,Thriller
+1650,18,Drama
+1651,878,Science Fiction
+1652,28,Action
+1653,53,Thriller
+1654,16,Animation
+1655,18,Drama
+1656,16,Animation
+1657,16,Animation
+1658,53,Thriller
+1659,10749,Romance
+1660,16,Animation
+1662,16,Animation
+1663,16,Animation
+1664,10749,Romance
+1665,16,Animation
+1666,878,Science Fiction
+1667,10749,Romance
+1668,35,Comedy
+1669,10749,Romance
+1670,878,Science Fiction
+1671,53,Thriller
+1672,878,Science Fiction
+1673,10749,Romance
+1674,10749,Romance
+1675,28,Action
+1679,878,Science Fiction
+1680,16,Animation
+1681,12,Adventure
+1682,28,Action
+1683,27,Horror
+1684,28,Action
+1685,878,Science Fiction
+1686,27,Horror
+1687,53,Thriller
+1688,18,Drama
+1689,16,Animation
+1690,10749,Romance
+1691,10749,Romance
+1692,878,Science Fiction
+1693,53,Thriller
+1694,16,Animation
+1695,16,Animation
+1696,27,Horror
+1697,12,Adventure
+1698,27,Horror
+1700,53,Thriller
+1701,10749,Romance
+1702,10749,Romance
+1703,878,Science Fiction
+1704,27,Horror
+1705,10749,Romance
+1706,28,Action
+1707,28,Action
+1708,18,Drama
+1710,53,Thriller
+1711,12,Adventure
+1712,35,Comedy
+1713,12,Adventure
+1714,35,Comedy
+1716,12,Adventure
+1717,12,Adventure
+1718,10749,Romance
+1719,16,Animation
+1720,35,Comedy
+1721,12,Adventure
+1722,28,Action
+1723,35,Comedy
+1724,12,Adventure
+1725,27,Horror
+1726,28,Action
+1727,35,Comedy
+1728,10749,Romance
+1729,27,Horror
+1730,878,Science Fiction
+1731,10749,Romance
+1732,878,Science Fiction
+1733,28,Action
+1734,18,Drama
+1735,35,Comedy
+1736,53,Thriller
+1737,35,Comedy
+1738,10749,Romance
+1739,878,Science Fiction
+1740,18,Drama
+1741,12,Adventure
+1742,878,Science Fiction
+1743,28,Action
+1744,16,Animation
+1746,16,Animation
+1747,10749,Romance
+1748,18,Drama
+1749,878,Science Fiction
+1753,18,Drama
+1754,10749,Romance
+1756,53,Thriller
+1758,12,Adventure
+1759,878,Science Fiction
+1760,35,Comedy
+1761,16,Animation
+1762,878,Science Fiction
+1763,16,Animation
+1764,28,Action
+1765,16,Animation
+1766,18,Drama
+1768,53,Thriller
+1769,878,Science Fiction
+1770,16,Animation
+1771,878,Science Fiction
+1773,10749,Romance
+1774,10749,Romance
+1776,10749,Romance
+1777,10749,Romance
+1778,878,Science Fiction
+1779,35,Comedy
+1780,18,Drama
+1781,27,Horror
+1782,53,Thriller
+1783,27,Horror
+1784,12,Adventure
+1785,27,Horror
+1786,53,Thriller
+1787,18,Drama
+1788,28,Action
+1790,35,Comedy
+1791,27,Horror
+1792,27,Horror
+1793,28,Action
+1794,16,Animation
+1795,35,Comedy
+1796,18,Drama
+1797,28,Action
+1798,16,Animation
+1799,27,Horror
+1800,18,Drama
+1801,12,Adventure
+1802,12,Adventure
+1803,12,Adventure
+1804,878,Science Fiction
+1805,18,Drama
+1806,878,Science Fiction
+1807,18,Drama
+1808,12,Adventure
+1809,35,Comedy
+1810,10749,Romance
+1811,27,Horror
+1812,35,Comedy
+1813,878,Science Fiction
+1814,35,Comedy
+1815,10749,Romance
+1816,18,Drama
+1817,35,Comedy
+1818,18,Drama
+1819,35,Comedy
+1820,53,Thriller
+1821,12,Adventure
+1822,18,Drama
+1823,53,Thriller
+1824,878,Science Fiction
+1825,53,Thriller
+1826,28,Action
+1827,10749,Romance
+1828,878,Science Fiction
+1829,27,Horror
+1830,27,Horror
+1831,35,Comedy
+1832,53,Thriller
+1833,10749,Romance
+1834,18,Drama
+1835,18,Drama
+1836,16,Animation
+1837,35,Comedy
+1838,878,Science Fiction
+1840,53,Thriller
+1841,18,Drama
+1842,878,Science Fiction
+1843,53,Thriller
+1844,28,Action
+1845,16,Animation
+1846,28,Action
+1850,53,Thriller
+1851,27,Horror
+1852,35,Comedy
+1853,18,Drama
+1854,53,Thriller
+1855,10749,Romance
+1856,16,Animation
+1857,16,Animation
+1858,18,Drama
+1859,18,Drama
+1860,12,Adventure
+1861,28,Action
+1862,10749,Romance
+1863,16,Animation
+1864,878,Science Fiction
+1865,878,Science Fiction
+1866,18,Drama
+1867,16,Animation
+1868,35,Comedy
+1870,878,Science Fiction
+1871,12,Adventure
+1872,878,Science Fiction
+1873,10749,Romance
+1874,53,Thriller
+1875,35,Comedy
+1877,12,Adventure
+1878,27,Horror
+1879,10749,Romance
+1880,10749,Romance
+1881,53,Thriller
+1882,18,Drama
+1883,27,Horror
+1884,18,Drama
+1885,12,Adventure
+1886,10749,Romance
+1887,35,Comedy
+1888,12,Adventure
+1889,18,Drama
+1890,27,Horror
+1891,53,Thriller
+1892,53,Thriller
+1893,53,Thriller
+1894,27,Horror
+1895,35,Comedy
+1896,35,Comedy
+1897,53,Thriller
+1898,27,Horror
+1899,12,Adventure
+1900,27,Horror
+1901,878,Science Fiction
+1902,28,Action
+1903,35,Comedy
+1904,18,Drama
+1905,10749,Romance
+1906,53,Thriller
+1907,35,Comedy
+1908,27,Horror
+1909,28,Action
+1910,35,Comedy
+1911,16,Animation
+1912,878,Science Fiction
+1913,35,Comedy
+1914,27,Horror
+1915,16,Animation
+1916,35,Comedy
+1917,28,Action
+1918,16,Animation
+1920,12,Adventure
+1921,12,Adventure
+1922,35,Comedy
+1923,10749,Romance
+1924,878,Science Fiction
+1925,35,Comedy
+1926,35,Comedy
+1928,18,Drama
+1929,878,Science Fiction
+1930,28,Action
+1932,18,Drama
+1933,27,Horror
+1934,28,Action
+1935,878,Science Fiction
+1936,10749,Romance
+1937,12,Adventure
+1938,10749,Romance
+1940,16,Animation
+1941,35,Comedy
+1942,10749,Romance
+1943,53,Thriller
+1944,878,Science Fiction
+1945,27,Horror
+1946,27,Horror
+1947,18,Drama
+1948,18,Drama
+1949,16,Animation
+1951,12,Adventure
+1952,28,Action
+1953,28,Action
+1954,27,Horror
+1955,12,Adventure
+1956,28,Action
+1957,16,Animation
+1958,16,Animation
+1961,10749,Romance
+1962,35,Comedy
+1963,27,Horror
+1965,18,Drama
+1966,28,Action
+1967,18,Drama
+1968,18,Drama
+1969,878,Science Fiction
+1970,10749,Romance
+1971,10749,Romance
+1972,878,Science Fiction
+1973,18,Drama
+1974,18,Drama
+1975,878,Science Fiction
+1976,35,Comedy
+1977,12,Adventure
+1978,12,Adventure
+1979,28,Action
+1980,18,Drama
+1981,16,Animation
+1982,878,Science Fiction
+1983,35,Comedy
+1984,10749,Romance
+1986,53,Thriller
+1987,28,Action
+1988,10749,Romance
+1989,28,Action
+1990,27,Horror
+1991,35,Comedy
+1992,10749,Romance
+1993,16,Animation
+1994,16,Animation
+1995,35,Comedy
+1996,35,Comedy
+1997,878,Science Fiction
+1998,35,Comedy
+1999,16,Animation
+2000,27,Horror

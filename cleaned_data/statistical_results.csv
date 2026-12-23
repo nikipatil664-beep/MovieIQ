@@ -1,0 +1,3 @@
+Test,Statistic,P_Value,Alpha,Conclusion
+Independent T-Test,2.0616702513558818,0.039682444907920326,0.05,Significant difference in popularity
+Chi-Square Test,1.735623765256192,0.9880720935327683,0.05,No significant association between genre and success
