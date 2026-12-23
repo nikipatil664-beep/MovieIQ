@@ -5,6 +5,10 @@ MovieIQ is a data analytics project that explores factors associated with movie 
 
 The project uses Python for data cleaning, exploratory data analysis, and statistical testing, along with Streamlit and Plotly to create an interactive dashboard.
 
+## 🚀 Live Demo
+
+Explore MovieIQ here: [MovieIQ Dashboard](https://movieiq-project-nikita.streamlit.app/)
+
 ## Features
 
 - Data cleaning and preprocessing of 2,000 movie records.
@@ -73,7 +77,7 @@ Otherwise, it is classified as unsuccessful.
 1. Clone the repository:
 
    ```bash
-   git clone <your-repository-url>
+   git clone https://github.com/nikipatil664-beep/MovieIQ.git
    ```
 
 2. Navigate to the project folder:
